@@ -23,7 +23,7 @@ Message: *Manufacturing still takes 45 days, exactly as in 2018; construction we
 
 ## 3. Can a slowdown be seen coming?
 
-Message: *Unsteady payers are the ones to watch: the more the payment time swings, the likelier the next slowdown.*
+Message: *Unsteady payers are the hardest to plan for: the more the payment time swings, the likelier a slowdown, and a speed-up too.*
 
 | Visual | Question it answers | Measures | By |
 |---|---|---|---|

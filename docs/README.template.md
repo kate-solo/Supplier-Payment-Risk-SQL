@@ -6,13 +6,14 @@
 
 The median time large UK companies take to pay fell from {{days_2018|.0f}} days in 2018 to {{days_2025|.0f}} in 2025, so the typical payer improved. A sudden slowdown (10 days or more)
 is hard to predict, with one useful sign: **unsteady payers slow down {{unsteady_vs_steady|.0f}} times as often as steady ones** ({{risk_unsteady|.1%}} against {{risk_steady|.1%}} per report).
+The sign shows uncertainty, not decline: even more of the unsteady payers ({{unsteady_speeding_up|.1%}}) pay 10 or more days *faster* next time.
 
 ![Risk of a slowdown by swing in payment time](docs/risk_by_swing.svg)
 
 ## What I would recommend to a supplier
 
-1. **Look at the last four reports, not the last one.** If the average payment time moved by 15 days or more, agree a lower credit limit or keep
-   a cash buffer. This flags {{unsteady_flags|.0%}} of reports and catches {{unsteady_catches|.0%}} of the slowdowns.
+1. **Look at the last four reports, not the last one.** If the average payment time moved by 15 days or more, plan with the slowest of the four
+   figures and keep a cash buffer. This flags {{unsteady_flags|.0%}} of reports and catches {{unsteady_catches|.0%}} of the slowdowns.
 2. **Do not panic over one bad figure.** A jump in late invoices looks alarming ({{risk_late_up|.1%}} slow down next), but a drop in late invoices carries almost the
    same risk ({{risk_late_down|.1%}}). Movement is the signal, not direction.
 3. **Plan cash by sector.** Manufacturing customers still take {{manufacturing_2025|.0f}} days, the same as in 2018. Construction went from {{construction_2018|.0f}} to {{construction_2025|.0f}}.
@@ -54,7 +55,7 @@ questions. DuckDB + dbt; all calculations are SQL.
 ## Limits
 
 - {{unsteady_false_alarms|.0%}} of flagged reports are followed by no slowdown. The sign helps to rank customers; it does not predict a single one.
-- Unsteady payers also speed up more often: {{unsteady_speeding_up|.1%}} pay 10 or more days faster in the next report. The sign measures uncertainty, not decline.
+- I chose the 15-day limit after looking at all years, so the comparison of the two periods is a consistency check, not a strict test on unseen data.
 - Among {{same_companies|,d}} companies present in both 2018 and 2025 the typical change is only {{same_median_change|+.0f}} day: {{same_faster|.0%}} pay faster, {{same_slower|.0%}} slower. Part of the overall gain comes from companies entering and leaving the data.
 - Companies report their own figures and nobody audits them. An average also hides which suppliers wait longest.
 - "Today" means 2025, the last full year. The {{reports_2026_so_far|,d}} reports for 2026 so far also give {{days_2026_so_far|.0f}} days.

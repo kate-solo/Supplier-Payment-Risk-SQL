@@ -6,13 +6,14 @@
 
 The median time large UK companies take to pay fell from 35 days in 2018 to 32 in 2025, so the typical payer improved. A sudden slowdown (10 days or more)
 is hard to predict, with one useful sign: **unsteady payers slow down 7 times as often as steady ones** (13.6% against 2.0% per report).
+The sign shows uncertainty, not decline: even more of the unsteady payers (18.4%) pay 10 or more days *faster* next time.
 
 ![Risk of a slowdown by swing in payment time](docs/risk_by_swing.svg)
 
 ## What I would recommend to a supplier
 
-1. **Look at the last four reports, not the last one.** If the average payment time moved by 15 days or more, agree a lower credit limit or keep
-   a cash buffer. This flags 17% of reports and catches 43% of the slowdowns.
+1. **Look at the last four reports, not the last one.** If the average payment time moved by 15 days or more, plan with the slowest of the four
+   figures and keep a cash buffer. This flags 17% of reports and catches 43% of the slowdowns.
 2. **Do not panic over one bad figure.** A jump in late invoices looks alarming (9.2% slow down next), but a drop in late invoices carries almost the
    same risk (8.7%). Movement is the signal, not direction.
 3. **Plan cash by sector.** Manufacturing customers still take 45 days, the same as in 2018. Construction went from 40 to 33.
@@ -54,6 +55,7 @@ questions. DuckDB + dbt; all calculations are SQL.
 ## Limits
 
 - 86% of flagged reports are followed by no slowdown. The sign helps to rank customers; it does not predict a single one.
+- I chose the 15-day limit after looking at all years, so the comparison of the two periods is a consistency check, not a strict test on unseen data.
 - Among 4,347 companies present in both 2018 and 2025 the typical change is only -1 day: 54% pay faster, 43% slower. Part of the overall gain comes from companies entering and leaving the data.
 - Companies report their own figures and nobody audits them. An average also hides which suppliers wait longest.
 - "Today" means 2025, the last full year. The 5,959 reports for 2026 so far also give 32 days.
