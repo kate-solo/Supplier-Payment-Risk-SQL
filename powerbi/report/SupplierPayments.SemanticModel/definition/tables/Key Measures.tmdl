@@ -1,0 +1,76 @@
+/// Holds the measures only.
+table 'Key Measures'
+
+	/// Usable six-month reports.
+	measure Reports = COUNTROWS ( 'Payment Reports' )
+		formatString: #,0
+
+	/// Companies that reported.
+	measure Companies = DISTINCTCOUNT ( 'Payment Reports'[Company Key] )
+		formatString: #,0
+
+	/// Days a typical report needs to pay a supplier.
+	measure 'Median Days' = MEDIAN ( 'Payment Reports'[Average Days] )
+		formatString: 0.0
+
+	/// One report in ten is at least this slow.
+	measure 'Slowest Tenth Days' = PERCENTILE.INC ( 'Payment Reports'[Average Days], 0.9 )
+		formatString: 0.0
+
+	/// Share of invoices paid after the agreed date, typical report.
+	measure 'Median % Late' = MEDIAN ( 'Payment Reports'[Pct Late] )
+		formatString: 0.0
+
+	/// Reports with an average above 60 days.
+	measure 'Share Over 60 Days' = DIVIDE ( CALCULATE ( [Reports], KEEPFILTERS ( 'Payment Reports'[Average Days] > 60 ) ), [Reports] )
+		formatString: 0.0%
+
+	/// Share that pays 10 or more days later in the next report.
+	measure 'Slowdown Risk' =
+			DIVIDE (
+			    CALCULATE ( [Reports], KEEPFILTERS ( 'Payment Reports'[Slows Down Next] = TRUE () ) ) + 0,
+			    CALCULATE ( [Reports], KEEPFILTERS ( NOT ISBLANK ( 'Payment Reports'[Slows Down Next] ) ) )
+			)
+		formatString: 0.0%
+
+	/// Median days beyond 30-day terms.
+	measure 'Extra Days' = MAX ( [Median Days] - 30, 0 )
+		formatString: 0.0
+
+	/// Cost of waiting those extra days, at an assumed 8% a year.
+	measure 'Financing Cost per £1m' = 1000000 * 0.08 * [Extra Days] / 365
+		formatString: £#,0
+
+	/// Upper end of the payment time axis, with room for labels.
+	measure 'Speed Top' = MAXX ( FILTER ( ALL ( 'Year'[Year] ), 'Year'[Year] <= 2025 ), [Slowest Tenth Days] ) * 1.18
+		formatString: 0
+		displayFolder: Display
+
+	/// Lower end of the payment time axis, with room for labels.
+	measure 'Speed Floor' = MAX ( 0, MINX ( FILTER ( ALL ( 'Year'[Year] ), 'Year'[Year] <= 2025 ), [Median Days] ) - 14 )
+		formatString: 0
+		displayFolder: Display
+
+	/// Upper end of the slowdown axis, with room for labels.
+	measure 'Risk Top' = MAXX ( CROSSJOIN ( FILTER ( ALL ( 'Year'[Year] ), 'Year'[Year] <= 2025 ), ALL ( 'Last Change'[Last Change] ) ), IF ( 'Year'[Year] >= 2019, [Slowdown Risk] ) ) * 1.18 + 0.01
+		formatString: 0%
+		displayFolder: Display
+
+	/// Name of the chosen sector.
+	measure 'Sector Name' = SELECTEDVALUE ( Sector[Sector], "All sectors" )
+		displayFolder: Display
+
+	/// Name of the chosen sector.
+	measure 'Sector Note' = "2025, " & SELECTEDVALUE ( Sector[Sector], "all sectors" )
+		displayFolder: Display
+
+	column Key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Key
+
+	partition 'Key Measures' = m
+		mode: import
+		source = #table(type table [Key = Int64.Type], {})

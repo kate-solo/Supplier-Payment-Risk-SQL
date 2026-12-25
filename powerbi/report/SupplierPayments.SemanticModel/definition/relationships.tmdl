@@ -1,0 +1,15 @@
+relationship 'Payment Reports to Year'
+	fromColumn: 'Payment Reports'.Year
+	toColumn: Year.Year
+
+relationship 'Payment Reports to Sector'
+	fromColumn: 'Payment Reports'.Sector
+	toColumn: Sector.Sector
+
+relationship 'Payment Reports to Swing Band'
+	fromColumn: 'Payment Reports'.'Swing Band'
+	toColumn: 'Swing Band'.'Swing Band'
+
+relationship 'Payment Reports to Last Change'
+	fromColumn: 'Payment Reports'.'Last Change'
+	toColumn: 'Last Change'.'Last Change'

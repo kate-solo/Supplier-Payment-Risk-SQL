@@ -1,0 +1,24 @@
+/// How much the average payment time moved in the last four reports of a company.
+table 'Swing Band'
+
+	column 'Swing Band'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Swing Band
+		sortByColumn: 'Sort Order'
+
+	column 'Sort Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Sort Order
+
+	partition 'Swing Band' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Swing Band.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Swing Band", type text}, {"Sort Order", Int64.Type}})
+				in
+				    Typed

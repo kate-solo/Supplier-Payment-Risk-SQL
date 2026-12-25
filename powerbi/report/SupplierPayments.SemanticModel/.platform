@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "SupplierPayments"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "4752a0f1-9e77-4955-a7f4-717ed3109ca1"
+  }
+}

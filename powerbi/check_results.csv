@@ -1,0 +1,82 @@
+context,measure,expected_sql,actual_dax,abs_difference,tolerance,result
+No filter (all years),Reports,104337,104337,0,0,match
+No filter (all years),Companies,9548,9548,0,0,match
+No filter (all years),Median Days,33.0,33,0.0,0.01,match
+No filter (all years),Slowest Tenth Days,58.0,58,0.0,0.01,match
+No filter (all years),Median % Late,20.0,20,0.0,0.01,match
+No filter (all years),Share Over 60 Days,0.08410247563184681,0.08410247563184681,0.0,1e-06,match
+No filter (all years),Slowdown Risk,0.05792068280479729,0.05792068280479729,0.0,1e-06,match
+No filter (all years),Extra Days,3.0,3,0.0,0.01,match
+No filter (all years),Financing Cost per £1m,657.5342465753424,657.5342465753424,0.0,0.01,match
+Year = 2018,Reports,13171,13171,0,0,match
+Year = 2018,Companies,6930,6930,0,0,match
+Year = 2018,Median Days,35.0,35,0.0,0.01,match
+Year = 2018,Slowest Tenth Days,59.0,59,0.0,0.01,match
+Year = 2018,Median % Late,25.0,25,0.0,0.01,match
+Year = 2018,Share Over 60 Days,0.08511122921570116,0.08511122921570116,0.0,1e-06,match
+Year = 2018,Slowdown Risk,0.0,0,0.0,1e-06,match
+Year = 2018,Extra Days,5.0,5,0.0,0.01,match
+Year = 2018,Financing Cost per £1m,1095.890410958904,1095.890410958904,0.0,0.01,match
+Year = 2025,Reports,11564,11564,0,0,match
+Year = 2025,Companies,6100,6100,0,0,match
+Year = 2025,Median Days,32.0,32,0.0,0.01,match
+Year = 2025,Slowest Tenth Days,57.0,57,0.0,0.01,match
+Year = 2025,Median % Late,15.0,15,0.0,0.01,match
+Year = 2025,Share Over 60 Days,0.07402282947077136,0.07402282947077136,0.0,1e-06,match
+Year = 2025,Slowdown Risk,0.05028224963412085,0.05028224963412085,0.0,1e-06,match
+Year = 2025,Extra Days,2.0,2,0.0,0.01,match
+Year = 2025,Financing Cost per £1m,438.35616438356163,438.35616438356163,0.0,0.01,match
+"Year = 2025, Sector = Manufacturing",Reports,1922,1922,0,0,match
+"Year = 2025, Sector = Manufacturing",Companies,1015,1015,0,0,match
+"Year = 2025, Sector = Manufacturing",Median Days,45.0,45,0.0,0.01,match
+"Year = 2025, Sector = Manufacturing",Slowest Tenth Days,69.0,69,0.0,0.01,match
+"Year = 2025, Sector = Manufacturing",Median % Late,21.0,21,0.0,0.01,match
+"Year = 2025, Sector = Manufacturing",Share Over 60 Days,0.1878251821019771,0.1878251821019771,0.0,1e-06,match
+"Year = 2025, Sector = Manufacturing",Slowdown Risk,0.05018587360594796,0.05018587360594796,0.0,1e-06,match
+"Year = 2025, Sector = Manufacturing",Extra Days,15.0,15,0.0,0.01,match
+"Year = 2025, Sector = Manufacturing",Financing Cost per £1m,3287.671232876712,3287.671232876712,0.0,0.01,match
+Sector = Construction,Reports,5817,5817,0,0,match
+Sector = Construction,Companies,540,540,0,0,match
+Sector = Construction,Median Days,35.0,35,0.0,0.01,match
+Sector = Construction,Slowest Tenth Days,55.0,55,0.0,0.01,match
+Sector = Construction,Median % Late,18.0,18,0.0,0.01,match
+Sector = Construction,Share Over 60 Days,0.05105724600309438,0.05105724600309438,0.0,1e-06,match
+Sector = Construction,Slowdown Risk,0.03183023872679045,0.03183023872679045,0.0,1e-06,match
+Sector = Construction,Extra Days,5.0,5,0.0,0.01,match
+Sector = Construction,Financing Cost per £1m,1095.890410958904,1095.890410958904,0.0,0.01,match
+Last Change = 10 or more days faster,Reports,4077,4077,0,0,match
+Last Change = 10 or more days faster,Companies,2665,2665,0,0,match
+Last Change = 10 or more days faster,Median Days,33.0,33,0.0,0.01,match
+Last Change = 10 or more days faster,Slowest Tenth Days,61.0,61,0.0,0.01,match
+Last Change = 10 or more days faster,Median % Late,24.0,24,0.0,0.01,match
+Last Change = 10 or more days faster,Share Over 60 Days,0.10203581064508217,0.10203581064508217,0.0,1e-06,match
+Last Change = 10 or more days faster,Slowdown Risk,0.2141280353200883,0.2141280353200883,0.0,1e-06,match
+Last Change = 10 or more days faster,Extra Days,3.0,3,0.0,0.01,match
+Last Change = 10 or more days faster,Financing Cost per £1m,657.5342465753424,657.5342465753424,0.0,0.01,match
+"Year = 2024, Last Change = Less than 5 days",Reports,7403,7403,0,0,match
+"Year = 2024, Last Change = Less than 5 days",Companies,4516,4516,0,0,match
+"Year = 2024, Last Change = Less than 5 days",Median Days,31.0,31,0.0,0.01,match
+"Year = 2024, Last Change = Less than 5 days",Slowest Tenth Days,54.0,54,0.0,0.01,match
+"Year = 2024, Last Change = Less than 5 days",Median % Late,14.0,14,0.0,0.01,match
+"Year = 2024, Last Change = Less than 5 days",Share Over 60 Days,0.051060380926651355,0.051060380926651355,0.0,1e-06,match
+"Year = 2024, Last Change = Less than 5 days",Slowdown Risk,0.033905173578279074,0.033905173578279074,0.0,1e-06,match
+"Year = 2024, Last Change = Less than 5 days",Extra Days,1.0,1,0.0,0.01,match
+"Year = 2024, Last Change = Less than 5 days",Financing Cost per £1m,219.17808219178082,219.17808219178082,0.0,0.01,match
+Swing Band = 25 days or more,Reports,6100,6100,0,0,match
+Swing Band = 25 days or more,Companies,1846,1846,0,0,match
+Swing Band = 25 days or more,Median Days,44.0,44,0.0,0.01,match
+Swing Band = 25 days or more,Slowest Tenth Days,87.0,87,0.0,0.01,match
+Swing Band = 25 days or more,Median % Late,32.0,32,0.0,0.01,match
+Swing Band = 25 days or more,Share Over 60 Days,0.2919672131147541,0.2919672131147541,0.0,1e-06,match
+Swing Band = 25 days or more,Slowdown Risk,0.1651794566726155,0.1651794566726155,0.0,1e-06,match
+Swing Band = 25 days or more,Extra Days,14.0,14,0.0,0.01,match
+Swing Band = 25 days or more,Financing Cost per £1m,3068.4931506849316,3068.4931506849316,0.0,0.01,match
+"Year = 2024, Swing Band = 0 to 4 days",Reports,4385,4385,0,0,match
+"Year = 2024, Swing Band = 0 to 4 days",Companies,2711,2711,0,0,match
+"Year = 2024, Swing Band = 0 to 4 days",Median Days,29.0,29,0.0,0.01,match
+"Year = 2024, Swing Band = 0 to 4 days",Slowest Tenth Days,51.0,51,0.0,0.01,match
+"Year = 2024, Swing Band = 0 to 4 days",Median % Late,12.0,12,0.0,0.01,match
+"Year = 2024, Swing Band = 0 to 4 days",Share Over 60 Days,0.033523375142531356,0.033523375142531356,0.0,1e-06,match
+"Year = 2024, Swing Band = 0 to 4 days",Slowdown Risk,0.0213339872486513,0.0213339872486513,0.0,1e-06,match
+"Year = 2024, Swing Band = 0 to 4 days",Extra Days,0.0,0,0.0,0.01,match
+"Year = 2024, Swing Band = 0 to 4 days",Financing Cost per £1m,0.0,0,0.0,0.01,match

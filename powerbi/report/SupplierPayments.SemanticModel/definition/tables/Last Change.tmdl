@@ -1,0 +1,24 @@
+/// How the payment time changed against the report before.
+table 'Last Change'
+
+	column 'Last Change'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Last Change
+		sortByColumn: 'Sort Order'
+
+	column 'Sort Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Sort Order
+
+	partition 'Last Change' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Last Change.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Last Change", type text}, {"Sort Order", Int64.Type}})
+				in
+				    Typed

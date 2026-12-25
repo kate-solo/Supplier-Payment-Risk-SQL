@@ -1,0 +1,68 @@
+/// One row per usable six-month report. Company Key is a neutral code.
+table 'Payment Reports'
+
+	column Year
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Sector
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Sector
+
+	column 'Swing Band'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Swing Band
+
+	column 'Last Change'
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Last Change
+
+	column 'Company Key'
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Company Key
+
+	column 'Period End'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Period End
+
+	column 'Average Days'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Average Days
+
+	column 'Pct Late'
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Pct Late
+
+	column 'Slows Down Next'
+		dataType: boolean
+		isHidden
+		summarizeBy: none
+		sourceColumn: Slows Down Next
+
+	partition 'Payment Reports' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Payment Reports.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"Sector", type text}, {"Swing Band", type text}, {"Last Change", type text}, {"Company Key", Int64.Type}, {"Period End", type date}, {"Average Days", type number}, {"Pct Late", type number}, {"Slows Down Next", type logical}})
+				in
+				    Typed

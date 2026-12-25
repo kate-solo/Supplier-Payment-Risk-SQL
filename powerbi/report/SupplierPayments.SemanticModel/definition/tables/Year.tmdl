@@ -1,0 +1,30 @@
+/// One row per calendar year, 2018 to 2026; 2026 is not complete.
+table Year
+
+	column Year
+		dataType: int64
+		isKey
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Year Start'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Year Start
+
+	column 'Is Complete'
+		dataType: boolean
+		summarizeBy: none
+		sourceColumn: Is Complete
+
+	partition Year = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Year.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Year", Int64.Type}, {"Year Start", type date}, {"Is Complete", type logical}})
+				in
+				    Typed

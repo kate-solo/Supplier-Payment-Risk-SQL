@@ -71,7 +71,13 @@ python ingest/load.py && dbt build --profiles-dir .
 python scripts/export_results.py && python scripts/export_powerbi.py
 ```
 
-Power BI report: in progress. The data package and measure definitions are in [`powerbi/`](powerbi/).
+## Power BI report
+
+[![First page of the Power BI report for different sectors; over all sectors a typical report needs 32 days to pay a supplier in 2025, down from 35 in 2018](docs/powerbi-demo.gif)](docs/powerbi-1.png)
+
+Open `powerbi/report/SupplierPayments.pbix` in Power BI Desktop: the data is inside. To use the project version, open `powerbi/report/SupplierPayments.pbip`, set the `DataFolder` parameter to your local `powerbi/data/` folder and refresh.
+
+More pages: [sectors](docs/powerbi-2.png), [warning signs](docs/powerbi-3.png). Model, measures and checks: [`powerbi/`](powerbi/MODEL.md), [notes](powerbi/REPORT_NOTES.md).
 
 ## Data and licence
 

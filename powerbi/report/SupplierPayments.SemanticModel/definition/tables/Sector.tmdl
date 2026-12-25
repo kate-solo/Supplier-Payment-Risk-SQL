@@ -1,0 +1,23 @@
+/// One row per industry section.
+table Sector
+
+	column Sector
+		dataType: string
+		isKey
+		summarizeBy: none
+		sourceColumn: Sector
+
+	column 'Sector Short'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Sector Short
+
+	partition Sector = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Sector.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"Sector", type text}}),
+				    Added1 = Table.AddColumn(Typed, "Sector Short", each if [Sector] = "Information and communication" then "IT and communication" else [Sector], type text)
+				in
+				    Added1

@@ -40,4 +40,4 @@ a handful of companies with four reports: read `Slowdown Risk` from 2019 on.
 | Extra Days | Median days beyond 30-day terms | `MAX ( [Median Days] - 30, 0 )` | `0.0` |
 | Financing Cost per £1m | Cost of waiting those extra days, at an assumed 8% a year | `1000000 * 0.08 * [Extra Days] / 365` | `£#,0` |
 
-The DAX has not been run yet. In Power BI, compare every measure with [`expected.json`](expected.json) before publishing.
+Every measure matches [`expected.json`](expected.json): 81 of 81 comparisons, run in Power BI ([check_results.csv](check_results.csv)). The report is in [`report/`](report/), and [REPORT_NOTES.md](REPORT_NOTES.md) lists what changed.
