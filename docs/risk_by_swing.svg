@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 352" width="860" height="352" role="img" aria-label="Share of companies paying 10 or more days later in the next report" font-family="Helvetica, Arial, sans-serif"><rect width="860" height="352" fill="#ffffff"/>
+<text x="20" y="32" font-size="18" font-weight="600" fill="#191919">The more a payment time swings, the likelier the next slowdown</text>
+<text x="20" y="54" font-size="13" fill="#666666">Share of companies that pay 10 or more days later in their next report, reports covering 2022-2026</text>
+<text x="180" y="90" font-size="11" fill="#666666" text-anchor="end">Swing in last four reports</text>
+<line x1="190.0" x2="190.0" y1="96" y2="308" stroke="#e6e6e6"/><text x="190.0" y="324" font-size="11" fill="#666666" text-anchor="middle">0%</text>
+<line x1="315.0" x2="315.0" y1="96" y2="308" stroke="#e6e6e6"/><text x="315.0" y="324" font-size="11" fill="#666666" text-anchor="middle">5%</text>
+<line x1="440.0" x2="440.0" y1="96" y2="308" stroke="#e6e6e6"/><text x="440.0" y="324" font-size="11" fill="#666666" text-anchor="middle">10%</text>
+<line x1="565.0" x2="565.0" y1="96" y2="308" stroke="#e6e6e6"/><text x="565.0" y="324" font-size="11" fill="#666666" text-anchor="middle">15%</text>
+<line x1="690.0" x2="690.0" y1="96" y2="308" stroke="#e6e6e6"/><text x="690.0" y="324" font-size="11" fill="#666666" text-anchor="middle">20%</text>
+<text x="180" y="120" font-size="12.5" fill="#191919" text-anchor="end">0 to 4 days</text><path d="M190,104 h44.9 q4,0 4,4 v14 q0,4 -4,4 h-44.9 z" fill="#257de0"/><text x="246.9" y="120" font-size="12" fill="#191919">2.0% <tspan fill="#666666">of 16,063 reports</tspan></text>
+<text x="180" y="160" font-size="12.5" fill="#191919" text-anchor="end">5 to 7 days</text><path d="M190,144 h75.3 q4,0 4,4 v14 q0,4 -4,4 h-75.3 z" fill="#257de0"/><text x="277.3" y="160" font-size="12" fill="#191919">3.2% <tspan fill="#666666">of 8,793 reports</tspan></text>
+<text x="180" y="200" font-size="12.5" fill="#191919" text-anchor="end">8 to 14 days</text><path d="M190,184 h171.5 q4,0 4,4 v14 q0,4 -4,4 h-171.5 z" fill="#257de0"/><text x="373.5" y="200" font-size="12" fill="#191919">7.0% <tspan fill="#666666">of 8,887 reports</tspan></text>
+<text x="180" y="240" font-size="12.5" fill="#191919" text-anchor="end">15 to 24 days</text><path d="M190,224 h274.1 q4,0 4,4 v14 q0,4 -4,4 h-274.1 z" fill="#257de0"/><text x="476.1" y="240" font-size="12" fill="#191919">11.1% <tspan fill="#666666">of 3,991 reports</tspan></text>
+<text x="180" y="280" font-size="12.5" fill="#191919" text-anchor="end">25 days or more</text><path d="M190,264 h421.1 q4,0 4,4 v14 q0,4 -4,4 h-421.1 z" fill="#257de0"/><text x="623.1" y="280" font-size="12" fill="#191919">17.0% <tspan fill="#666666">of 2,829 reports</tspan></text>
+<text x="20" y="344" font-size="11" fill="#666666">Swing = slowest minus fastest average payment time. Source: UK payment practice reports, own calculation.</text></svg>

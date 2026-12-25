@@ -1,0 +1,82 @@
+{
+  "tolerance": "days and £: 0.01; ratios: 0.000001; counts: exact",
+  "contexts": {
+    "No filter (all years)": {
+      "Reports": 104337,
+      "Companies": 9548,
+      "Median Days": 33.0,
+      "Slowest Tenth Days": 58.0,
+      "Median % Late": 20.0,
+      "Share Over 60 Days": 0.08410247563184681,
+      "Slowdown Risk": 0.05794329267395495,
+      "Extra Days": 3.0,
+      "Financing Cost per £1m": 657.5342465753424
+    },
+    "Year = 2018": {
+      "Reports": 13171,
+      "Companies": 6930,
+      "Median Days": 35.0,
+      "Slowest Tenth Days": 59.0,
+      "Median % Late": 25.0,
+      "Share Over 60 Days": 0.08511122921570116,
+      "Slowdown Risk": 0.0,
+      "Extra Days": 5.0,
+      "Financing Cost per £1m": 1095.890410958904
+    },
+    "Year = 2025": {
+      "Reports": 11564,
+      "Companies": 6100,
+      "Median Days": 32.0,
+      "Slowest Tenth Days": 57.0,
+      "Median % Late": 15.0,
+      "Share Over 60 Days": 0.07402282947077136,
+      "Slowdown Risk": 0.05027699383296749,
+      "Extra Days": 2.0,
+      "Financing Cost per £1m": 438.35616438356163
+    },
+    "Year = 2025, Sector = Manufacturing": {
+      "Reports": 1922,
+      "Companies": 1015,
+      "Median Days": 45.0,
+      "Slowest Tenth Days": 69.0,
+      "Median % Late": 21.0,
+      "Share Over 60 Days": 0.1878251821019771,
+      "Slowdown Risk": 0.05018587360594796,
+      "Extra Days": 15.0,
+      "Financing Cost per £1m": 3287.671232876712
+    },
+    "Sector = Construction": {
+      "Reports": 5817,
+      "Companies": 540,
+      "Median Days": 35.0,
+      "Slowest Tenth Days": 55.0,
+      "Median % Late": 18.0,
+      "Share Over 60 Days": 0.05105724600309438,
+      "Slowdown Risk": 0.03183023872679045,
+      "Extra Days": 5.0,
+      "Financing Cost per £1m": 1095.890410958904
+    },
+    "Swing Band = 25 days or more": {
+      "Reports": 6100,
+      "Companies": 1846,
+      "Median Days": 44.0,
+      "Slowest Tenth Days": 87.0,
+      "Median % Late": 32.0,
+      "Share Over 60 Days": 0.2919672131147541,
+      "Slowdown Risk": 0.16531379924767373,
+      "Extra Days": 14.0,
+      "Financing Cost per £1m": 3068.4931506849316
+    },
+    "Year = 2024, Swing Band = 0 to 4 days": {
+      "Reports": 4385,
+      "Companies": 2711,
+      "Median Days": 29.0,
+      "Slowest Tenth Days": 51.0,
+      "Median % Late": 12.0,
+      "Share Over 60 Days": 0.033523375142531356,
+      "Slowdown Risk": 0.0213339872486513,
+      "Extra Days": 0.0,
+      "Financing Cost per £1m": 0.0
+    }
+  }
+}

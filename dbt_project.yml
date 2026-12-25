@@ -1,0 +1,17 @@
+name: supplier_payment_risk
+version: "1.0.0"
+config-version: 2
+profile: supplier_payment_risk
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]
+vars:
+  official_extract: "2026-06-01"   # the day the government downloaded the data for its own statistics
+  slowdown_days: 10                # a customer "slows down" when it pays at least this many days later than in the report before
+models:
+  supplier_payment_risk:
+    +materialized: table
+seeds:
+  supplier_payment_risk:
+    official_statistics: {+column_types: {section: varchar}}
+    sic_section: {+column_types: {section: varchar}}

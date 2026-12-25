@@ -1,0 +1,11 @@
+version: 2
+models:
+  - name: stg_reports
+    columns: [{name: report_id, data_tests: [unique, not_null]}, {name: company_number, data_tests: [not_null]}]
+  - name: dim_company
+    columns: [{name: company_number, data_tests: [unique]}, {name: company_key, data_tests: [unique]}, {name: section, data_tests: [not_null]}]
+  - name: fct_payment_reports
+    columns:
+      - {name: report_id, data_tests: [unique]}
+      - {name: company_key, data_tests: [not_null, {relationships: {arguments: {to: ref('dim_company'), field: company_key}}}]}
+      - {name: average_days, data_tests: [not_null]}

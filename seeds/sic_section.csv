@@ -1,0 +1,22 @@
+section,sector,first_division,last_division
+A,Agriculture,1,3
+B,Mining and quarrying,5,9
+C,Manufacturing,10,33
+D,Energy supply,35,35
+E,Water and waste,36,39
+F,Construction,41,43
+G,Wholesale and retail,45,47
+H,Transport and storage,49,53
+I,Hotels and restaurants,55,56
+J,Information and communication,58,63
+K,Finance and insurance,64,66
+L,Real estate,68,68
+M,Professional services,69,75
+N,Business support services,77,82
+O,Public administration,84,84
+P,Education,85,85
+Q,Health and social work,86,88
+R,Arts and recreation,90,93
+S,Other services,94,96
+T,Households,97,98
+U,International bodies,99,99
