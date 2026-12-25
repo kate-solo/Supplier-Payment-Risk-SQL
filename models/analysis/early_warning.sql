@@ -10,6 +10,14 @@ with signs as (
     union all
     select sample, 'unsteady: swings of 15 days or more', slows_down, speeds_up, slows_down_for_two_reports from {{ ref('int_next_report') }} where swing_days >= 15
     union all
+    select sample, 'just got 10 or more days faster', slows_down, speeds_up, slows_down_for_two_reports from {{ ref('int_next_report') }} where change_days <= -10
+    union all
+    select sample, 'unsteady, now at its fastest', slows_down, speeds_up, slows_down_for_two_reports from {{ ref('int_next_report') }} where swing_days >= 15 and place_in_last_four = 'fastest'
+    union all
+    select sample, 'unsteady, now in between', slows_down, speeds_up, slows_down_for_two_reports from {{ ref('int_next_report') }} where swing_days >= 15 and place_in_last_four = 'in between'
+    union all
+    select sample, 'unsteady, now at its slowest', slows_down, speeds_up, slows_down_for_two_reports from {{ ref('int_next_report') }} where swing_days >= 15 and place_in_last_four = 'slowest'
+    union all
     select sample, 'steady: swings of 4 days or less', slows_down, speeds_up, slows_down_for_two_reports from {{ ref('int_next_report') }} where swing_days <= 4
 ),
 

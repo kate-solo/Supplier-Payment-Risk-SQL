@@ -2,21 +2,21 @@
 
 **Business question:** When a large company starts to pay its suppliers later, can the supplier see it coming?
 
-## Answer: -3 days
+## Answer: 22%, about 1 in 5
 
-The median time large UK companies take to pay fell from 35 days in 2018 to 32 in 2025, so the typical payer improved. A sudden slowdown (10 days or more)
-is hard to predict, with one useful sign: **unsteady payers slow down 7 times as often as steady ones** (13.6% against 2.0% per report).
-The sign shows uncertainty, not decline: even more of the unsteady payers (18.4%) pay 10 or more days *faster* next time.
+of companies that suddenly pay **10 or more days faster** slow down by 10 or more days in their very next report. The average risk is 5.3%. So the clearest warning I found is good news, not bad news:
+it is mostly a return to old habits, not a new decline. In the typical case the payment time went from 49 days to 29 and back to 50.
+Overall, large UK companies did get faster: the median went from 35 days in 2018 to 32 in 2025.
 
-![Risk of a slowdown by swing in payment time](docs/risk_by_swing.svg)
+![Risk of a slowdown by change in the last report](docs/risk_by_last_change.svg)
 
 ## What I would recommend to a supplier
 
-1. **Look at the last four reports, not the last one.** If the average payment time moved by 15 days or more, plan with the slowest of the four
-   figures and keep a cash buffer. This flags 17% of reports and catches 43% of the slowdowns.
-2. **Do not panic over one bad figure.** A jump in late invoices looks alarming (9.2% slow down next), but a drop in late invoices carries almost the
-   same risk (8.7%). Movement is the signal, not direction.
-3. **Plan cash by sector.** Manufacturing customers still take 45 days, the same as in 2018. Construction went from 40 to 33.
+1. **Do not relax payment terms because of one fast report.** Wait until the improvement has lasted.
+2. **Plan cash with the slowest of the last four reports,** not the latest. Among customers with an unsteady record, 20% slow down when they are at their fastest, and only
+   7% when they are at their slowest.
+3. **Do not panic over more late invoices.** After a jump in late invoices 9.2% slow down, but after a drop it is almost the same (8.7%).
+4. **Plan by sector.** Manufacturing customers still take 45 days, the same as in 2018. Construction went from 40 to 33.
 
 What waiting costs: for £1 million owed on 30-day terms, a payer at the edge of the slowest quarter keeps the money 14 extra days, about £3,068 at an
 assumed 8% borrowing cost. At the edge of the slowest tenth it is 27 days and £5,918.
@@ -49,13 +49,14 @@ questions. DuckDB + dbt; all calculations are SQL.
 
 - **Against official statistics:** the government publishes its own medians from the same data. Mine are equal in 7 of 8 years for payment time and in 8 of 8 for late
   invoices, and the number of valid reports is within 0.4%. By sector, 97% of 176 medians are within one day. The one different year is 2025 (31 against 32 days): the median falls right between the two.
-- **Both periods agree:** in 2018-2021 the same sign gave 12.7% against 3.1%.
+- **Both periods agree:** in 2018-2021 the same sign gave 20.4%, against an average of 6.6%. The numbers above are for 2022-2026 (2,252 sudden improvements).
 - **Broken on purpose:** 10% of reports submitted twice do not change the result. Wrong payment times or a missing sector make a test fail, as they should.
 
 ## Limits
 
-- 86% of flagged reports are followed by no slowdown. The sign helps to rank customers; it does not predict a single one.
-- I chose the 15-day limit after looking at all years, so the comparison of the two periods is a consistency check, not a strict test on unseen data.
+- 78% of sudden improvements are not followed by a sudden slowdown, and the sign comes before only 23% of all slowdowns. It tells a supplier where to be careful; it does not predict.
+- 75% of these slowdowns end at or below the old payment time (within 5 days). The rest are slower than before.
+- I chose this sign after looking at the results of all years. That it holds in both periods is a consistency check, not a strict test on unseen data.
 - Among 4,347 companies present in both 2018 and 2025 the typical change is only -1 day: 54% pay faster, 43% slower. Part of the overall gain comes from companies entering and leaving the data.
 - Companies report their own figures and nobody audits them. An average also hides which suppliers wait longest.
 - "Today" means 2025, the last full year. The 5,959 reports for 2026 so far also give 32 days.

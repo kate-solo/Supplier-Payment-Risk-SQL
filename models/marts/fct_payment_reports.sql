@@ -15,6 +15,11 @@ select
     r.pct_over_60,
     row_number() over company as report_number,
     max(r.average_days) over last_four - min(r.average_days) over last_four as swing_days,     -- slowest minus fastest of the last four reports
+    case
+        when r.average_days = min(r.average_days) over last_four then 'fastest'
+        when r.average_days = max(r.average_days) over last_four then 'slowest'
+        else 'in between'
+    end as place_in_last_four,
     lag(r.average_days) over company as previous_days,
     lag(r.pct_late) over company as previous_pct_late,
     lag(r.pct_over_60) over company as previous_pct_over_60,

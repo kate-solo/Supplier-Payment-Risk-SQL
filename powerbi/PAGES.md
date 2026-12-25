@@ -23,9 +23,10 @@ Message: *Manufacturing still takes 45 days, exactly as in 2018; construction we
 
 ## 3. Can a slowdown be seen coming?
 
-Message: *Unsteady payers are the hardest to plan for: the more the payment time swings, the likelier a slowdown, and a speed-up too.*
+Message: *About one in five companies that suddenly pay 10 or more days faster slow down again in the next report: a return to habit, not a new decline.*
 
 | Visual | Question it answers | Measures | By |
 |---|---|---|---|
-| Bar chart | Does an unsteady history warn us? | Slowdown Risk | Swing Band[Swing Band] (without "Fewer than four reports") |
-| Line chart | Is that true every year? | Slowdown Risk | Year[Year] from 2019, legend Swing Band |
+| Bar chart | What happens after a sudden change? | Slowdown Risk | Last Change[Last Change] (without "Not known") |
+| Line chart | Is that true every year? | Slowdown Risk | Year[Year] 2019-2025, legend Last Change |
+| Bar chart | Does an unsteady history matter too? | Slowdown Risk | Swing Band[Swing Band] (without "Fewer than four reports") |

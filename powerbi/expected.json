@@ -8,7 +8,7 @@
       "Slowest Tenth Days": 58.0,
       "Median % Late": 20.0,
       "Share Over 60 Days": 0.08410247563184681,
-      "Slowdown Risk": 0.05794329267395495,
+      "Slowdown Risk": 0.05792068280479729,
       "Extra Days": 3.0,
       "Financing Cost per £1m": 657.5342465753424
     },
@@ -30,7 +30,7 @@
       "Slowest Tenth Days": 57.0,
       "Median % Late": 15.0,
       "Share Over 60 Days": 0.07402282947077136,
-      "Slowdown Risk": 0.05027699383296749,
+      "Slowdown Risk": 0.05028224963412085,
       "Extra Days": 2.0,
       "Financing Cost per £1m": 438.35616438356163
     },
@@ -56,6 +56,28 @@
       "Extra Days": 5.0,
       "Financing Cost per £1m": 1095.890410958904
     },
+    "Last Change = 10 or more days faster": {
+      "Reports": 4077,
+      "Companies": 2665,
+      "Median Days": 33.0,
+      "Slowest Tenth Days": 61.0,
+      "Median % Late": 24.0,
+      "Share Over 60 Days": 0.10203581064508217,
+      "Slowdown Risk": 0.2141280353200883,
+      "Extra Days": 3.0,
+      "Financing Cost per £1m": 657.5342465753424
+    },
+    "Year = 2024, Last Change = Less than 5 days": {
+      "Reports": 7403,
+      "Companies": 4516,
+      "Median Days": 31.0,
+      "Slowest Tenth Days": 54.0,
+      "Median % Late": 14.0,
+      "Share Over 60 Days": 0.051060380926651355,
+      "Slowdown Risk": 0.033905173578279074,
+      "Extra Days": 1.0,
+      "Financing Cost per £1m": 219.17808219178082
+    },
     "Swing Band = 25 days or more": {
       "Reports": 6100,
       "Companies": 1846,
@@ -63,7 +85,7 @@
       "Slowest Tenth Days": 87.0,
       "Median % Late": 32.0,
       "Share Over 60 Days": 0.2919672131147541,
-      "Slowdown Risk": 0.16531379924767373,
+      "Slowdown Risk": 0.1651794566726155,
       "Extra Days": 14.0,
       "Financing Cost per £1m": 3068.4931506849316
     },

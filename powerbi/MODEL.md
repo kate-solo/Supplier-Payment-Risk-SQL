@@ -10,6 +10,7 @@ with `DataFolder` as a text parameter). Company names and numbers are left out; 
 | Year | one row per calendar year, 2018-2026; `Year Start` is a date; 2026 is not complete | dimension |
 | Sector | one row per industry section | dimension |
 | Swing Band | how much the average payment time moved in a company's last four reports; sort by `Sort Order` | dimension |
+| Last Change | how the payment time changed against the report before; sort by `Sort Order`; "Not known" when there is no next report or a short history | dimension |
 | Payment Reports | one row per usable six-month report | fact |
 
 ## Relationships (single direction, dimension filters fact, one to many)
@@ -19,6 +20,7 @@ with `DataFolder` as a text parameter). Company names and numbers are left out; 
 | Year[Year] | Payment Reports[Year] |
 | Sector[Sector] | Payment Reports[Sector] |
 | Swing Band[Swing Band] | Payment Reports[Swing Band] |
+| Last Change[Last Change] | Payment Reports[Last Change] |
 
 Hide `Company Key` and the raw figures on the fact table. Year is a label: do not summarise it. `Slows Down Next` is blank when there is no
 following report or fewer than four reports; blanks are not "no". Reporting started in 2017, so 2018 has only
